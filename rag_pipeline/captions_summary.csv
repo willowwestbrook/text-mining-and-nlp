@@ -1,0 +1,14 @@
+type,number,caption,page
+Table,1,Table 1: Results and some details from data mining algorithms,5
+Table,2,Table 2: Error estimation using random forests,6
+Table,3,Table 3: Error estimation using boosted tree,6
+Table,4,Table 4: Voting process,6
+Table,5,Table 5: Levels of each factor,7
+Table,6,Table 6: Estimated and Validated Values,7
+Table,7,Table 7: Response surface design with one response,8
+Table,8,Table 8: Rank the most important factors,8
+Table,9,Table 9: Effects estimation,8
+Table,10,Table 9.,8
+Table,11,Table 10: ANOVA analysis,9
+Table,12,Table 11.,9
+Table,13,Table 11: Recommendations for corrective action,10

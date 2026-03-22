@@ -1,0 +1,450 @@
+Recipe Title,Entity Text,Label,Start Char,End Char,Entity Length
+My Favorite Apple Pie Recipe (VIDEO) - Sally's Baking Addiction,Homemade Pie Crust,PERSON,0,18,18
+My Favorite Apple Pie Recipe (VIDEO) - Sally's Baking Addiction,I&#8217;ve,PERSON,934,944,10
+My Favorite Apple Pie Recipe (VIDEO) - Sally's Baking Addiction,homemade shield,PERSON,2642,2657,15
+Dreamy Apple Pie Recipe - How to Make Apple Pie,Granny Smith,PERSON,51,63,12
+Dreamy Apple Pie Recipe - How to Make Apple Pie,vanilla,PERSON,187,194,7
+Dreamy Apple Pie Recipe - How to Make Apple Pie,"butter
+3/4 c.",PERSON,288,301,13
+Dreamy Apple Pie Recipe - How to Make Apple Pie,Serve,PERSON,1261,1266,5
+Apple Pie Recipe | King Arthur Baking,Arthur Unbleached,PERSON,23,40,17
+Apple Pie Recipe | King Arthur Baking,Arthur Unbleached,PERSON,368,385,17
+Apple Pie Recipe | King Arthur Baking,Flour,PERSON,398,403,5
+Apple Pie Recipe | King Arthur Baking,Pat,PERSON,1633,1636,3
+The BEST Apple Pie Recipe (VIDEO) - NatashasKitchen.com,Granny Smith Apples,PERSON,41,60,19
+The BEST Apple Pie Recipe (VIDEO) - NatashasKitchen.com,Peel,PERSON,634,638,4
+The BEST Apple Pie Recipe (VIDEO) - NatashasKitchen.com,Bake,PERSON,1423,1427,4
+Apple Pie Bars - Cooking Classy,Peel,PERSON,947,951,4
+Apple Pie Bars - Cooking Classy,Bake,PERSON,2221,2225,4
+Apple Pie Recipe - Preppy Kitchen,Bake,PERSON,1265,1269,4
+Apple Slab Pie (with Crumb Topping) - Cooking Classy,cinnamon nutmeg,PERSON,1593,1608,15
+Apple Slab Pie (with Crumb Topping) - Cooking Classy,Bake,PERSON,1974,1978,4
+Apple Slab Pie (with Crumb Topping) - Cooking Classy,Bake,PERSON,2002,2006,4
+Apple Slab Pie (with Crumb Topping) - Cooking Classy,Transfer,PERSON,2479,2487,8
+Apple Pie Bars - Cooking Classy,Peel,PERSON,947,951,4
+Apple Pie Bars - Cooking Classy,Bake,PERSON,2221,2225,4
+Yummy Crunchy Apple Pie Recipe  - Food.com,Granny Smith,PERSON,228,240,12
+Yummy Crunchy Apple Pie Recipe  - Food.com,Bake,PERSON,1021,1025,4
+Dutch Apple Pie Recipe  - Food.com,Bake,PERSON,759,763,4
+Kentucky Apple Festival Apple Pie Recipe  - Food.com,Peel,PERSON,416,420,4
+Kentucky Apple Festival Apple Pie Recipe  - Food.com,Bake,PERSON,620,624,4
+Decadent Apple Pie Recipe  - Food.com,nutmeg,PERSON,671,677,6
+Decadent Apple Pie Recipe  - Food.com,Bake,PERSON,987,991,4
+Unbelievable Apple Pie Recipe  - Food.com,Granny Smith,PERSON,15,27,12
+Unbelievable Apple Pie Recipe  - Food.com,Bake,PERSON,559,563,4
+Swedish Apple Pie Recipe  - Food.com,Fill,PERSON,203,207,4
+Swedish Apple Pie Recipe  - Food.com,Bake,PERSON,449,453,4
+Easy Dutch Apple Pie Recipe  - Food.com,Granny Smith,PERSON,254,266,12
+Easy Dutch Apple Pie Recipe  - Food.com,Cook,PERSON,567,571,4
+Easy Dutch Apple Pie Recipe  - Food.com,Bake,PERSON,733,737,4
+Amish Sour Cream Apple Pie Recipe  - Food.com,Bake,PERSON,382,386,4
+Amish Sour Cream Apple Pie Recipe  - Food.com,Bake,PERSON,519,523,4
+Deep Dish Apple Pie With Its Own Crust Recipe  - Food.com,Bake,PERSON,401,405,4
+"Mini Apple Pies (So Easy, Not Much Hassle!) Recipe  - Food.com",Bake,PERSON,1057,1061,4
+Illinois Apple Pie Recipe  - Food.com,Lift,PERSON,1025,1029,4
+Illinois Apple Pie Recipe  - Food.com,Brush,PERSON,1198,1203,5
+Illinois Apple Pie Recipe  - Food.com,Bake,PERSON,1251,1255,4
+Apple Slab Pie with Maple Icing - Sally's Baking Addiction,confectioners&#8217,PERSON,614,633,19
+Apple Slab Pie with Maple Icing - Sally's Baking Addiction,Bake,PERSON,2761,2765,4
+Apple Hand Pies - Sally's Baking Addiction,Homemade Pie Crust,PERSON,0,18,18
+Apple Hand Pies - Sally's Baking Addiction,Bake,PERSON,2685,2689,4
+Easy Apple Turnovers (VIDEO) - NatashasKitchen.com,Granny Smith,PERSON,120,132,12
+Easy Apple Turnovers (VIDEO) - NatashasKitchen.com,Thoroughly Beat,PERSON,1002,1017,15
+Easy Apple Turnovers (VIDEO) - NatashasKitchen.com,Brush,PERSON,1051,1056,5
+Apple Pie Bars - JoyFoodSunshine,¼ cup,PERSON,322,327,5
+Classic Apple Pie Recipe | Epicurious,Coarse,PERSON,452,458,6
+Classic Apple Pie Recipe | Epicurious,Peel,PERSON,1927,1931,4
+Classic Apple Pie Recipe | Epicurious,¼ cup flour,PERSON,2028,2039,11
+Classic Apple Pie Recipe | Epicurious,¼ teaspoon,PERSON,2072,2082,10
+Classic Apple Pie Recipe | Epicurious,Brush,PERSON,2613,2618,5
+BA's Best Apple Pie Recipe | Epicurious,kosher,PERSON,59,65,6
+BA's Best Apple Pie Recipe | Epicurious,Pink,PERSON,165,169,4
+BA's Best Apple Pie Recipe | Epicurious,¼ cup,PERSON,270,275,5
+BA's Best Apple Pie Recipe | Epicurious,½,PERSON,342,343,1
+BA's Best Apple Pie Recipe | Epicurious,kosher,PERSON,349,355,6
+BA's Best Apple Pie Recipe | Epicurious,¼ tsp,PERSON,361,366,5
+BA's Best Apple Pie Recipe | Epicurious,¼ tsp,PERSON,384,389,5
+BA's Best Apple Pie Recipe | Epicurious,Cook,PERSON,2648,2652,4
+BA's Best Apple Pie Recipe | Epicurious,Bake,PERSON,3580,3584,4
+Apple Pie With Cheddar Cheese Crust Recipe | Epicurious,½,PERSON,34,35,1
+Apple Pie With Cheddar Cheese Crust Recipe | Epicurious,Morton,PERSON,79,85,6
+Apple Pie With Cheddar Cheese Crust Recipe | Epicurious,Granny Smith,PERSON,326,338,12
+Apple Pie With Cheddar Cheese Crust Recipe | Epicurious,kosher,PERSON,460,466,6
+Apple Pie With Cheddar Cheese Crust Recipe | Epicurious,½,PERSON,590,591,1
+Apple Pie With Cheddar Cheese Crust Recipe | Epicurious,Morton,PERSON,635,641,6
+Apple Pie With Cheddar Cheese Crust Recipe | Epicurious,½,PERSON,659,660,1
+Apple Pie With Cheddar Cheese Crust Recipe | Epicurious,¼ cup,PERSON,867,872,5
+Apple Pie With Cheddar Cheese Crust Recipe | Epicurious,Peel,PERSON,1713,1717,4
+Apple Pie With Cheddar Cheese Crust Recipe | Epicurious,Granny Smith,PERSON,1757,1769,12
+Apple Pie With Cheddar Cheese Crust Recipe | Epicurious,¼ tsp,PERSON,1919,1924,5
+Apple Pie With Cheddar Cheese Crust Recipe | Epicurious,kosher,PERSON,1926,1932,6
+Fried Apple Pies Recipe | Epicurious,Morton,PERSON,111,117,6
+Fried Apple Pies Recipe | Epicurious,¼ tsp,PERSON,417,422,5
+Fried Apple Pies Recipe | Epicurious,Morton,PERSON,653,659,6
+Fried Apple Pies Recipe | Epicurious,¼ tsp,PERSON,1522,1527,5
+Fried Apple Pies Recipe | Epicurious,Cook,PERSON,1633,1637,4
+Dutch Apple Pie Recipe | Epicurious,Morton,PERSON,67,73,6
+Dutch Apple Pie Recipe | Epicurious,¼ tsp,PERSON,86,91,5
+Dutch Apple Pie Recipe | Epicurious,½,PERSON,195,196,1
+Dutch Apple Pie Recipe | Epicurious,Rice,PERSON,204,208,4
+Dutch Apple Pie Recipe | Epicurious,Granny Smith,PERSON,257,269,12
+Dutch Apple Pie Recipe | Epicurious,Pink,PERSON,282,286,4
+Dutch Apple Pie Recipe | Epicurious,Granny Smith,PERSON,296,308,12
+Dutch Apple Pie Recipe | Epicurious,Morton,PERSON,535,541,6
+Dutch Apple Pie Recipe | Epicurious,½,PERSON,554,555,1
+Dutch Apple Pie Recipe | Epicurious,Morton,PERSON,764,770,6
+Dutch Apple Pie Recipe | Epicurious,Rice,PERSON,884,888,4
+Dutch Apple Pie Recipe | Epicurious,Morton,PERSON,1002,1008,6
+Dutch Apple Pie Recipe | Epicurious,¼ tsp,PERSON,1026,1031,5
+Dutch Apple Pie Recipe | Epicurious,½,PERSON,1266,1267,1
+Dutch Apple Pie Recipe | Epicurious,Pat,PERSON,1898,1901,3
+Dutch Apple Pie Recipe | Epicurious,Granny Smith,PERSON,2184,2196,12
+Dutch Apple Pie Recipe | Epicurious,Pink,PERSON,2209,2213,4
+Dutch Apple Pie Recipe | Epicurious,Granny Smith,PERSON,2223,2235,12
+Dutch Apple Pie Recipe | Epicurious,ground cinnamon,PERSON,2417,2432,15
+Dutch Apple Pie Recipe | Epicurious,Morton,PERSON,2467,2473,6
+Dutch Apple Pie Recipe | Epicurious,½,PERSON,2491,2492,1
+Dutch Apple Pie Recipe | Epicurious,Cook,PERSON,2930,2934,4
+Dutch Apple Pie Recipe | Epicurious,Morton,PERSON,3393,3399,6
+Dutch Apple Pie Recipe | Epicurious,¼ tsp,PERSON,3441,3446,5
+Dutch Apple Pie Recipe | Epicurious,Bake,PERSON,4385,4389,4
+Apple Pie Cookies Recipe | Epicurious,¼ cup,PERSON,0,5,5
+Apple Pie Cookies Recipe | Epicurious,Morton,PERSON,56,62,6
+Apple Pie Cookies Recipe | Epicurious,½,PERSON,374,375,1
+Apple Pie Cookies Recipe | Epicurious,Morton,PERSON,423,429,6
+Apple Pie Cookies Recipe | Epicurious,Pulse ¼ cup,PERSON,688,699,11
+Apple Pie Cookies Recipe | Epicurious,Morton,PERSON,751,757,6
+Apple Pie Cookies Recipe | Epicurious,Peel,PERSON,1557,1561,4
+Apple Pie Cookies Recipe | Epicurious,½,PERSON,1788,1789,1
+Apple Pie Cookies Recipe | Epicurious,¼ tsp,PERSON,1812,1817,5
+Apple Pie Cookies Recipe | Epicurious,Morton,PERSON,1838,1844,6
+Apple Pie Cookies Recipe | Epicurious,Cook,PERSON,1920,1924,4
+Apple Pie Cookies Recipe | Epicurious,Brush,PERSON,2972,2977,5
+Apple-Rose Pie Recipe | Epicurious,Morton,PERSON,121,127,6
+Apple-Rose Pie Recipe | Epicurious,Pink,PERSON,253,257,4
+Apple-Rose Pie Recipe | Epicurious,Granny Smith,PERSON,266,278,12
+Apple-Rose Pie Recipe | Epicurious,¼ tsp,PERSON,510,515,5
+Apple-Rose Pie Recipe | Epicurious,Morton,PERSON,566,572,6
+Apple-Rose Pie Recipe | Epicurious,rose water,PERSON,642,652,10
+Apple-Rose Pie Recipe | Epicurious,Bake,PERSON,2979,2983,4
+BA's Best Deep-Dish Apple Pie Recipe | Epicurious,½,PERSON,2,3,1
+BA's Best Deep-Dish Apple Pie Recipe | Epicurious,¼ cup,PERSON,291,296,5
+BA's Best Deep-Dish Apple Pie Recipe | Epicurious,¼ teaspoon,PERSON,397,407,10
+BA's Best Deep-Dish Apple Pie Recipe | Epicurious,Cook,PERSON,2668,2672,4
+BA's Best Deep-Dish Apple Pie Recipe | Epicurious,Bake,PERSON,3503,3507,4
+Layered Apple Pie With Phyllo Crust Recipe | Epicurious,Whisk,PERSON,390,395,5
+Layered Apple Pie With Phyllo Crust Recipe | Epicurious,Bake,PERSON,1785,1789,4
+Hoosier Mama Classic Apple Pie Recipe | Epicurious,Epi,PERSON,2119,2122,3
+Hoosier Mama Classic Apple Pie Recipe | Epicurious,Pie Wash,PERSON,2254,2262,8
+Best Apple Pie Recipe  - Food.com,Peel,PERSON,427,431,4
+Best Apple Pie Recipe  - Food.com,Bake,PERSON,894,898,4
+Sugar Free Apple Pie Recipe  - Food.com,Splenda,PERSON,391,398,7
+Sugar Free Apple Pie Recipe  - Food.com,Bake,PERSON,663,667,4
+Sugar Free Apple Pie Recipe  - Food.com,Lite Frozen,PERSON,755,766,11
+Sugar-Crusted Swedish Apple Pie Recipe  - Food.com,Granny Smith,PERSON,36,48,12
+Sugar-Crusted Swedish Apple Pie Recipe  - Food.com,"350&deg;F.
+Mix",PERSON,392,406,14
+Sugar-Crusted Swedish Apple Pie Recipe  - Food.com,Beat,PERSON,445,449,4
+Sugar-Crusted Swedish Apple Pie Recipe  - Food.com,bake approx.40 minutes,PERSON,546,568,22
+Sugar-Crusted Swedish Apple Pie Recipe  - Food.com,Bake,PERSON,776,780,4
+Anme's Apple Crumb Pie Recipe  - Food.com,Bake,PERSON,1181,1185,4
+Iron Skillet Apple Pie Recipe  - Food.com,Bake,PERSON,619,623,4
+Iron Skillet Apple Pie Recipe  - Food.com,Serve,PERSON,661,666,5
+Russian Apple Pie Recipe  - Food.com,Bake,PERSON,536,540,4
+Russian Apple Pie Recipe  - Food.com,Apples,PERSON,605,611,6
+Apple Crumb Pie Recipe  - Food.com,nutmeg,PERSON,269,275,6
+Apple Crumb Pie Recipe  - Food.com,Peel,PERSON,291,295,4
+Apple Crumb Pie Recipe  - Food.com,Bake,PERSON,525,529,4
+Awesome Gluten-Free Apple Pie Recipe - Food.com,Bob,PERSON,34,37,3
+Awesome Gluten-Free Apple Pie Recipe - Food.com,Gluten Free Flour,PERSON,62,79,17
+Awesome Gluten-Free Apple Pie Recipe - Food.com,Avail,PERSON,81,86,5
+Awesome Gluten-Free Apple Pie Recipe - Food.com,Bob,PERSON,177,180,3
+Awesome Gluten-Free Apple Pie Recipe - Food.com,Granny Smith,PERSON,458,470,12
+Awesome Gluten-Free Apple Pie Recipe - Food.com,nutmeg,PERSON,1812,1818,6
+Awesome Gluten-Free Apple Pie Recipe - Food.com,Bake,PERSON,2205,2209,4
+Apple Shortbread Pie Recipe  - Food.com,Pat 3/4,PERSON,566,573,7
+Cousin Jim's Amazing Apple Pie Recipe  - Food.com,Mix,PERSON,555,558,3
+Cousin Jim's Amazing Apple Pie Recipe  - Food.com,Mix Salt,PERSON,649,657,8
+Cousin Jim's Amazing Apple Pie Recipe  - Food.com,Flour,PERSON,659,664,5
+Cousin Jim's Amazing Apple Pie Recipe  - Food.com,Shortening,PERSON,670,680,10
+Cousin Jim's Amazing Apple Pie Recipe  - Food.com,Bake,PERSON,1231,1235,4
+Caramel Apple Pie With Crunchy Crumb Topping Recipe  - Food.com,square,PERSON,504,510,6
+Caramel Apple Pie With Crunchy Crumb Topping Recipe  - Food.com,Bake,PERSON,523,527,4
+Caramel Apple Pie With Crunchy Crumb Topping Recipe  - Food.com,Bake,PERSON,800,804,4
+Caramel Apple Pie With Crunchy Crumb Topping Recipe  - Food.com,Serve,PERSON,1100,1105,5
+Pennsylvania Dutch Apple Crumb Pie Recipe  - Food.com,Granny Smith,PERSON,164,176,12
+Pennsylvania Dutch Apple Crumb Pie Recipe  - Food.com,Rub,PERSON,625,628,3
+Pennsylvania Dutch Apple Crumb Pie Recipe  - Food.com,Bake,PERSON,748,752,4
+Paula Deen's Apple Butter Pumpkin Pie Recipe  - Food.com,Bake,PERSON,490,494,4
+Blue Ribbon Apple Pie Recipe  - Food.com,Bake,PERSON,656,660,4
+Southern Living Granny Smith Apple Pie Recipe  - Food.com,Bake,PERSON,822,826,4
+Southern Living Granny Smith Apple Pie Recipe  - Food.com,Reduce,PERSON,859,865,6
+Dutch Apple Pie (Oma's Appeltaart) Recipe  - Food.com,Peel,PERSON,1021,1025,4
+Dutch Apple Pie (Oma's Appeltaart) Recipe  - Food.com,Bake,PERSON,2027,2031,4
+Dutch Apple Pie (Oma's Appeltaart) Recipe  - Food.com,Serve,PERSON,2329,2334,5
+Crumbly Apple Pie Recipe  - Food.com,nutmeg,PERSON,1088,1094,6
+Crumbly Apple Pie Recipe  - Food.com,Bake,PERSON,1224,1228,4
+Pumpkin Apple Pie Recipe  - Food.com,Cook,PERSON,584,588,4
+Pumpkin Apple Pie Recipe  - Food.com,Bake,PERSON,764,768,4
+Pumpkin Apple Pie Recipe  - Food.com,Cool,PERSON,961,965,4
+Crunch Top Apple Pie (Paula Deen) Recipe  - Food.com,Granny Smith,PERSON,282,294,12
+Crunch Top Apple Pie (Paula Deen) Recipe  - Food.com,Bake,PERSON,1163,1167,4
+Sinful Apple Pie Recipe  - Food.com,Bake,PERSON,644,648,4
+Appelpaj  Swedish Apple Pie Recipe  - Food.com,Peel,PERSON,363,367,4
+Appelpaj  Swedish Apple Pie Recipe  - Food.com,Bake,PERSON,678,682,4
+Golden Delicious Apple Pie With Oatmeal Crumb Topping Recipe  - Food.com,nutmeg,PERSON,750,756,6
+Golden Delicious Apple Pie With Oatmeal Crumb Topping Recipe  - Food.com,Scatter,PERSON,1117,1124,7
+Golden Delicious Apple Pie With Oatmeal Crumb Topping Recipe  - Food.com,Bake,PERSON,1710,1714,4
+Apple Crumble Pie - Sally's Baking Addiction,Homemade Pie Crust,PERSON,0,18,18
+Sour Cream Apple Pie Recipe  - Food.com,Bake,PERSON,358,362,4
+Sour Cream Apple Pie Recipe  - Food.com,Bake,PERSON,467,471,4
+Dried Apple Pie Recipe  - Food.com,Cook,PERSON,339,343,4
+Dried Apple Pie Recipe  - Food.com,Bake,PERSON,607,611,4
+Amelia's French Apple Pie Recipe  - Food.com,Combine,PERSON,419,426,7
+Amelia's French Apple Pie Recipe  - Food.com,Bake,PERSON,612,616,4
+Five-Star Apple Pie Recipe  - Food.com,Granny Smith,PERSON,25,37,12
+Five-Star Apple Pie Recipe  - Food.com,nutmeg,PERSON,555,561,6
+Five-Star Apple Pie Recipe  - Food.com,Cook,PERSON,610,614,4
+Five-Star Apple Pie Recipe  - Food.com,Bake 40-45 minutes,PERSON,1028,1046,18
+Ritz Mock Apple Pie Recipe  - Food.com,Bake,PERSON,711,715,4
+Classic Two Crust Apple Pie Recipe  - Food.com,Bake,PERSON,544,548,4
+Apple Pie With Oatmeal Crumble Topping Recipe  - Food.com,Melt,PERSON,486,490,4
+Apple Pie With Oatmeal Crumble Topping Recipe  - Food.com,x3,PERSON,846,848,2
+Apple Pie With Oatmeal Crumble Topping Recipe  - Food.com,Bake,PERSON,992,996,4
+Apple Pie With Oatmeal Crumble Topping Recipe  - Food.com,Scatter,PERSON,1242,1249,7
+Apple Pie With Oatmeal Crumble Topping Recipe  - Food.com,Bake,PERSON,1605,1609,4
+Old Fashion Apple Pie Recipe  - Baking.Food.com,Bake,PERSON,718,722,4
+Old Fashioned Apple Pie Recipe  - Food.com,Bake,PERSON,611,615,4
+No Grief Paper Bag Apple Pie Recipe  - Food.com,Bake,PERSON,835,839,4
+Caramel Pecan Apple Pie Recipe  - Food.com,Bake,PERSON,837,841,4
+Caramel Crunch Apple Pie Recipe  - Baking.Food.com,Granny Smith,PERSON,51,63,12
+Caramel Crunch Apple Pie Recipe  - Baking.Food.com,Bake,PERSON,1142,1146,4
+Caramel Crunch Apple Pie Recipe  - Baking.Food.com,Serve,PERSON,1198,1203,5
+Apple Crumb Deep Dish Pie Recipe  - Baking.Food.com,Granny Smith,PERSON,114,126,12
+Apple Crumb Deep Dish Pie Recipe  - Baking.Food.com,Peel,PERSON,444,448,4
+Apple Crumb Deep Dish Pie Recipe  - Baking.Food.com,Bake,PERSON,1121,1125,4
+Mom's Dutch Apple Pie Recipe  - Food.com,Beat,PERSON,454,458,4
+Mom's Dutch Apple Pie Recipe  - Food.com,Cook,PERSON,536,540,4
+Mom's Dutch Apple Pie Recipe  - Food.com,graham cracker,PERSON,1037,1051,14
+Mom's Dutch Apple Pie Recipe  - Food.com,graham cracker,PERSON,1138,1152,14
+Mom's Dutch Apple Pie Recipe  - Food.com,servings&quot,PERSON,1334,1347,13
+Impossibly Easy French Apple Pie Recipe  - Food.com,Bisquick,PERSON,24,32,8
+Impossibly Easy French Apple Pie Recipe  - Food.com,Bisquick,PERSON,292,300,8
+Easy-to-Make Apple Pie Recipe  - Food.com,Bake,PERSON,788,792,4
+New York State Apple Pie Recipe  - Food.com,Bake,PERSON,694,698,4
+Simple &amp; Tasty Apple Pie Recipe  - Food.com,Bake,PERSON,1393,1397,4
+Simple &amp; Tasty Apple Pie Recipe  - Food.com,Enjoy,PERSON,1479,1484,5
+French Apple Pie Recipe  - Food.com,Bake,PERSON,717,721,4
+French Apple Pie Recipe  - Food.com,Bake,PERSON,789,793,4
+Crunch Top Apple Pie Recipe  - Food.com,Serve,PERSON,610,615,5
+Oatmeal Cookie Apple Pie Recipe  - Food.com,Bake,PERSON,718,722,4
+Oatmeal Cookie Apple Pie Recipe  - Food.com,Serve,PERSON,747,752,5
+Country Apple Crisp Pie Recipe  - Food.com,Granny Smith,PERSON,50,62,12
+Country Apple Crisp Pie Recipe  - Food.com,Melt,PERSON,488,492,4
+Country Apple Crisp Pie Recipe  - Food.com,Bake,PERSON,675,679,4
+Crunchy Crumb Apple Pie Recipe  - Baking.Food.com,Peel,PERSON,837,841,4
+Crunchy Crumb Apple Pie Recipe  - Baking.Food.com,Pat,PERSON,1150,1153,3
+Crunchy Crumb Apple Pie Recipe  - Baking.Food.com,Bake,PERSON,1252,1256,4
+Old Fashioned Apple Cider Pie Recipe  - Food.com,Macs,PERSON,80,84,4
+Old Fashioned Apple Cider Pie Recipe  - Food.com,Granny Smith's,PERSON,88,102,14
+Old Fashioned Apple Cider Pie Recipe  - Food.com,Ground,PERSON,293,299,6
+Old Fashioned Apple Cider Pie Recipe  - Food.com,Cook,PERSON,1089,1093,4
+Old Fashioned Apple Cider Pie Recipe  - Food.com,Bake,PERSON,1609,1613,4
+Cream Cheese Caramel Walnut Apple Pie Recipe  - Thanksgiving.Food.com,Bake,PERSON,966,970,4
+Cream Cheese Caramel Walnut Apple Pie Recipe  - Thanksgiving.Food.com,Serve,PERSON,1102,1107,5
+Brown Sugar Apple Pie (No Crust) Recipe  - Food.com,Bake,PERSON,522,526,4
+Brown Sugar Apple Pie (No Crust) Recipe  - Food.com,Serve,PERSON,570,575,5
+Toffee Apple Turnover Pie Recipe  - Food.com,Line,PERSON,297,301,4
+Toffee Apple Turnover Pie Recipe  - Food.com,Brush,PERSON,1087,1092,5
+Toffee Apple Turnover Pie Recipe  - Food.com,Bake,PERSON,1191,1195,4
+Pillsbury Perfect Apple Pie Recipe  - Food.com,Bake 40 - 45 minutes,PERSON,583,603,20
+Bizooey's Apple Crumble Pie - With Crust Recipe! Recipe  - Food.com,Bake,PERSON,1049,1053,4
+Apple Rhubarb Pie Recipe  - Baking.Food.com,Bake,PERSON,636,640,4
+Candy Apple Pie Recipe  - Food.com,Bake,PERSON,773,777,4
+English Apple Pie Recipe  - Thanksgiving.Food.com,Peel,PERSON,185,189,4
+English Apple Pie Recipe  - Thanksgiving.Food.com,Bake,PERSON,410,414,4
+Mark's Favorite Classic Double-Crust Apple Pie Recipe  - Food.com,Flatten,PERSON,1058,1065,7
+Mark's Favorite Classic Double-Crust Apple Pie Recipe  - Food.com,Brush,PERSON,1910,1915,5
+Mark's Favorite Classic Double-Crust Apple Pie Recipe  - Food.com,Serve,PERSON,2289,2294,5
+Bite Sized Apple Pies Recipe  - Food.com,Peel,PERSON,636,640,4
+Bite Sized Apple Pies Recipe  - Food.com,Cook,PERSON,711,715,4
+Bite Sized Apple Pies Recipe  - Food.com,Cook,PERSON,833,837,4
+Scrunchy Apple Pie Recipe  - Food.com,Bake,PERSON,656,660,4
+Caramel Apple Pie II Recipe  - Food.com,jonathan apples,PERSON,147,162,15
+Caramel Apple Pie II Recipe  - Food.com,Bake,PERSON,401,405,4
+Brown Butter Creamy Apple Pie Recipe  - Food.com,Bake,PERSON,1171,1175,4
+Brown Butter Creamy Apple Pie Recipe  - Food.com,Bake,PERSON,1300,1304,4
+Apple Pie by Grandma Ople Recipe  - Food.com,Granny Smith,PERSON,337,349,12
+Apple Pie by Grandma Ople Recipe  - Food.com,Melt,PERSON,416,420,4
+Apple Pie by Grandma Ople Recipe  - Food.com,Pour,PERSON,1050,1054,4
+Apple Pie by Grandma Ople Recipe  - Food.com,Bake,PERSON,1108,1112,4
+Sugarless Apple Pie Recipe  - Food.com,Cook,PERSON,349,353,4
+Sugarless Apple Pie Recipe  - Food.com,Bake,PERSON,530,534,4
+Old-Fashioned Apple Pie ( Splenda ) Recipe  - Food.com,Combine Splenda,PERSON,364,379,15
+Old-Fashioned Apple Pie ( Splenda ) Recipe  - Food.com,Bake,PERSON,617,621,4
+Cinnamon Crumble-Top Apple Pie Recipe  - Food.com,Bake,PERSON,1308,1312,4
+Cinnamon Crumble-Top Apple Pie Recipe  - Food.com,Bake,PERSON,1459,1463,4
+Apple Sour Cream Pie Recipe  - Food.com,Granny Smith,PERSON,83,95,12
+Apple Sour Cream Pie Recipe  - Food.com,Bake,PERSON,567,571,4
+Apple Sour Cream Pie Recipe  - Food.com,Remove,PERSON,858,864,6
+Sugar-free Apple Pie Recipe  - Baking.Food.com,Pie Filling,PERSON,425,436,11
+Sugar-free Apple Pie Recipe  - Baking.Food.com,Peel,PERSON,439,443,4
+Sugar-free Apple Pie Recipe  - Baking.Food.com,Bake,PERSON,666,670,4
+Green Apple Pie Recipe  - Food.com,Bake,PERSON,879,883,4
+Cheddar Crumble Apple Pie Recipe  - Baking.Food.com,Firmly Packed,PERSON,101,114,13
+Cheddar Crumble Apple Pie Recipe  - Baking.Food.com,Ground,PERSON,143,149,6
+Cheddar Crumble Apple Pie Recipe  - Baking.Food.com,Granny Smith's,PERSON,235,249,14
+Cheddar Crumble Apple Pie Recipe  - Baking.Food.com,"Ground
+Make",PERSON,424,435,11
+Cheddar Crumble Apple Pie Recipe  - Baking.Food.com,Combine,PERSON,469,476,7
+Cheddar Crumble Apple Pie Recipe  - Baking.Food.com,Bake,PERSON,730,734,4
+Cheddar Crumble Apple Pie Recipe  - Baking.Food.com,Serve,PERSON,791,796,5
+Flaky Deep-Dish Apple Pie Recipe  - Food.com,Idiot Proof Step-By-,PERSON,208,228,20
+Flaky Deep-Dish Apple Pie Recipe  - Food.com,Serve,PERSON,1617,1622,5
+Dutch Crumble Apple Pie Recipe  - Food.com,Mix Filling,PERSON,298,309,11
+Dutch Crumble Apple Pie Recipe  - Food.com,Cook,PERSON,393,397,4
+My Very Favorite Apple Crumb Pie Recipe  - Food.com,Bake,PERSON,1143,1147,4
+Deep-Dish Apple Pie Recipe  - Food.com,Freezing Instructions:,PERSON,3918,3940,22
+Butter Rum Walnut Apple Pie Recipe  - Food.com,Bake,PERSON,681,685,4
+Red Cinnamon Apple Pie Recipe  - Food.com,unbeaten  (,PERSON,153,164,11
+Red Cinnamon Apple Pie Recipe  - Food.com,Brush,PERSON,1227,1232,5
+Red Cinnamon Apple Pie Recipe  - Food.com,Bake,PERSON,1327,1331,4
+Apple Crumb Pie Recipe  - Baking.Food.com,johnathan apples,PERSON,16,32,16
+Apple Crumb Pie Recipe  - Baking.Food.com,Peel,PERSON,280,284,4
+Apple Crumb Pie Recipe  - Baking.Food.com,Bake,PERSON,586,590,4
+Apple Crumb Pie Recipe  - Baking.Food.com,Serve,PERSON,754,759,5
+Gigi's French Apple Pie Recipe  - Food.com,Bake,PERSON,305,309,4
+Apple Pie Recipe  - Baking.Food.com,Peel,PERSON,831,835,4
+Apple Pie Recipe  - Baking.Food.com,Bake,PERSON,1804,1808,4
+Sharon's Whiskey-French Apple Pie Recipe  - Food.com,Peel,PERSON,818,822,4
+Sharon's Whiskey-French Apple Pie Recipe  - Food.com,nutmeg,PERSON,1005,1011,6
+Sharon's Whiskey-French Apple Pie Recipe  - Food.com,Bake,PERSON,1240,1244,4
+Caramel Apple Pie Recipe  - Thanksgiving.Food.com,Peel,PERSON,312,316,4
+Caramel Apple Pie Recipe  - Thanksgiving.Food.com,Melt,PERSON,459,463,4
+Honey Apple Pie Recipe  - Food.com,Bake,PERSON,373,377,4
+Far Breton Aux Pommes (Apple Pie) Recipe  - Food.com,Peel,PERSON,125,129,4
+Apple Quince Pie Recipe  - Food.com,Bake,PERSON,820,824,4
+Apple Quince Pie Recipe  - Food.com,F. Bake,PERSON,898,905,7
+Bourbon Apple Pie Recipe  - Food.com,Peel,PERSON,324,328,4
+Bourbon Apple Pie Recipe  - Food.com,Toss,PERSON,423,427,4
+Bourbon Apple Pie Recipe  - Food.com,Cook,PERSON,524,528,4
+Bourbon Apple Pie Recipe  - Food.com,Reduce,PERSON,599,605,6
+Bourbon Apple Pie Recipe  - Food.com,Simmer,PERSON,665,671,6
+Bourbon Apple Pie Recipe  - Food.com,Remove,PERSON,714,720,6
+Bourbon Apple Pie Recipe  - Food.com,Slice,PERSON,819,824,5
+Bourbon Apple Pie Recipe  - Food.com,Bake,PERSON,1040,1044,4
+Bourbon Apple Pie Recipe  - Food.com,Reduce,PERSON,1079,1085,6
+Bourbon Apple Pie Recipe  - Food.com,Serve,PERSON,1217,1222,5
+Simple Swedish Apple Pie Recipe  - Food.com,granny smith,PERSON,22,34,12
+Simple Swedish Apple Pie Recipe  - Food.com,Bake,PERSON,440,444,4
+Stella's White Bread Apple Pie Recipe  - Food.com,Bake,PERSON,572,576,4
+Apple Raisin Pie Recipe  - Food.com,Toss,PERSON,311,315,4
+Apple Raisin Pie Recipe  - Food.com,Bake,PERSON,437,441,4
+Dutch Apple Pie Recipe  - Food.com,Melt,PERSON,472,476,4
+Dutch Apple Pie Recipe  - Food.com,Bake,PERSON,587,591,4
+Old Fashioned English Apple Pie With a Kiss and a Squeeze! Recipe  - Food.com,Bake,PERSON,1422,1426,4
+Sour Cream Apple Pie Recipe  - Food.com,Beat,PERSON,269,273,4
+Sour Cream Apple Pie Recipe  - Food.com,Bake,PERSON,374,378,4
+Mile-High Caramel Apple Pie Recipe  - Food.com,Roast,PERSON,683,688,5
+Mile-High Caramel Apple Pie Recipe  - Food.com,Brush,PERSON,1289,1294,5
+Mile-High Caramel Apple Pie Recipe  - Food.com,Bake,PERSON,1478,1482,4
+Mile-High Caramel Apple Pie Recipe  - Food.com,Bake,PERSON,1517,1521,4
+Mile-High Caramel Apple Pie Recipe  - Food.com,Serve,PERSON,1688,1693,5
+Rhubarb Apple Pie Recipe  - Food.com,Cook,PERSON,317,321,4
+Rhubarb Apple Pie Recipe  - Food.com,Remove,PERSON,382,388,6
+Rhubarb Apple Pie Recipe  - Food.com,Bake,PERSON,1237,1241,4
+Violet's Apple Pie Recipe  - Food.com,Dab,PERSON,642,645,3
+Violet's Apple Pie Recipe  - Food.com,Bake,PERSON,667,671,4
+Violet's Apple Pie Recipe  - Food.com,Serve,PERSON,713,718,5
+Apple Pie Recipe  - Food.com,Peel,PERSON,202,206,4
+Apple Pie Recipe  - Food.com,Bake,PERSON,488,492,4
+Pumpkin Dutch Apple Pie Recipe  - Food.com,Bake @ 375 f.,PERSON,884,897,13
+Katia's Apple Pie Recipe  - Food.com,Peel,PERSON,166,170,4
+Katia's Apple Pie Recipe  - Food.com,Bake,PERSON,833,837,4
+Apple Tosca Pie Recipe  - Food.com,Peel,PERSON,566,570,4
+Apple Tosca Pie Recipe  - Food.com,Bake,PERSON,646,650,4
+Easy Caramel Apple Pie Recipe  - Food.com,Bake,PERSON,392,396,4
+Apple Streusel Mince Pie Recipe  - Food.com,Bake,PERSON,789,793,4
+Lattice-crust Apple Pie Recipe  - Baking.Food.com,Brush,PERSON,1468,1473,5
+Lattice-crust Apple Pie Recipe  - Baking.Food.com,Bake,PERSON,1490,1494,4
+Apple Raspberry Pie Recipe  - Food.com,Peel,PERSON,1032,1036,4
+Apple Raspberry Pie Recipe  - Food.com,Bake 425 degrees,PERSON,1548,1564,16
+Apple Crumb Cheesecake Pie Recipe  - Food.com,Bake,PERSON,783,787,4
+Bacon Apple Pie Recipe  - Food.com,Bake,PERSON,1354,1358,4
+Apple Crunch Pie Recipe  - Food.com,Pat,PERSON,778,781,3
+Apple Crunch Pie Recipe  - Food.com,Bake,PERSON,878,882,4
+Holiday Apple Pie Recipe  - Food.com,Granny Smith,PERSON,153,165,12
+Holiday Apple Pie Recipe  - Food.com,Apple Pie Bake,PERSON,329,343,14
+Holiday Apple Pie Recipe  - Food.com,Bake,PERSON,1204,1208,4
+Custard Apple Pie Recipe  - Food.com,Bake,PERSON,588,592,4
+Custard Apple Pie Recipe  - Food.com,Bake,PERSON,875,879,4
+Buttered Rum Apple Pie Recipe  - Food.com,Melt 1/4,PERSON,496,504,8
+Buttered Rum Apple Pie Recipe  - Food.com,Bake,PERSON,1109,1113,4
+Sausage and Apple Pie in a Cheddar Crust Recipe  - Food.com,Granny Smiths,PERSON,524,537,13
+Sausage and Apple Pie in a Cheddar Crust Recipe  - Food.com,Cortlands,PERSON,584,593,9
+Sausage and Apple Pie in a Cheddar Crust Recipe  - Food.com,Cortlands,PERSON,672,681,9
+Sausage and Apple Pie in a Cheddar Crust Recipe  - Food.com,Peel,PERSON,1787,1791,4
+Sausage and Apple Pie in a Cheddar Crust Recipe  - Food.com,BAKE,PERSON,2314,2318,4
+Casseys Apple Pie Recipe  - Food.com,Peel,PERSON,138,142,4
+Casseys Apple Pie Recipe  - Food.com,Bake,PERSON,558,562,4
+Cover Shot Apple Cider Pie Recipe  - Food.com,Pink Lady,PERSON,482,491,9
+Cover Shot Apple Cider Pie Recipe  - Food.com,Winesap,PERSON,493,500,7
+Cover Shot Apple Cider Pie Recipe  - Food.com,Granny Smith,PERSON,512,524,12
+Cover Shot Apple Cider Pie Recipe  - Food.com,Combine 1/3 cup,PERSON,650,665,15
+Cover Shot Apple Cider Pie Recipe  - Food.com,bottomed saucepan,PERSON,1357,1374,17
+Cover Shot Apple Cider Pie Recipe  - Food.com,Cook,PERSON,1392,1396,4
+Cover Shot Apple Cider Pie Recipe  - Food.com,Combine,PERSON,1492,1499,7
+Streusel Crumb Topped Apple Pie Recipe  - Food.com,Mix,PERSON,425,428,3
+Apple Pie With Fluffy Cream Recipe  - Food.com,Peel,PERSON,535,539,4
+Apple Pie With Fluffy Cream Recipe  - Food.com,Bake,PERSON,887,891,4
+Spiced Streusel Sour Cream Apple Pie Recipe  - Food.com,Toss,PERSON,892,896,4
+Spiced Streusel Sour Cream Apple Pie Recipe  - Food.com,Bake,PERSON,1154,1158,4
+Spiced Streusel Sour Cream Apple Pie Recipe  - Food.com,Transfer,PERSON,1270,1278,8
+Spiced Streusel Sour Cream Apple Pie Recipe  - Food.com,Serve,PERSON,1310,1315,5
+Norwegian Apple Pan Pie Recipe  - Food.com,Bake,PERSON,676,680,4
+All-American Apple Pie Recipe  - Food.com,Flatten,PERSON,934,941,7
+All-American Apple Pie Recipe  - Food.com,Flour,PERSON,1282,1287,5
+All-American Apple Pie Recipe  - Food.com,Brush,PERSON,2017,2022,5
+Canadian - Apple Maple Crumble Pie Recipe  - Baking.Food.com,Bake,PERSON,463,467,4
+Dutch Apple Pie Recipe  - Food.com,jonathan,PERSON,111,119,8
+Dutch Apple Pie Recipe  - Food.com,Peel,PERSON,505,509,4
+Dutch Apple Pie Recipe  - Food.com,Bake,PERSON,787,791,4
+Apple Butter Pumpkin Pecan Streusel Pie Recipe  - Food.com,nutmeg,PERSON,496,502,6
+Apple Butter Pumpkin Pecan Streusel Pie Recipe  - Food.com,Bake,PERSON,563,567,4
+Crumb Top Apple Pie Recipe  - Thanksgiving.Food.com,Dab,PERSON,592,595,3
+Crumb Top Apple Pie Recipe  - Thanksgiving.Food.com,Bake,PERSON,614,618,4
+Crumb Top Apple Pie Recipe  - Thanksgiving.Food.com,Serve,PERSON,639,644,5
+Simple Blackberry and Apple Pie Recipe  - Food.com,Peel,PERSON,147,151,4
+Simple Blackberry and Apple Pie Recipe  - Food.com,Simmer,PERSON,254,260,6
+Simple Blackberry and Apple Pie Recipe  - Food.com,Bake,PERSON,783,787,4
+Simple Blackberry and Apple Pie Recipe  - Food.com,Splenda,PERSON,921,928,7
+Genesee Valley Apple Crumb Pie (Ny State) Recipe  - Food.com,Combine 1/2,PERSON,480,491,11
+Genesee Valley Apple Crumb Pie (Ny State) Recipe  - Food.com,Bake,PERSON,744,748,4
+Topless Apple Pie Recipe  - Food.com,Chilled,PERSON,896,903,7
+Topless Apple Pie Recipe  - Food.com,Bake,PERSON,1618,1622,4
+Walnut Streusel Apple Pie Recipe  - Food.com,Peel,PERSON,625,629,4
+Walnut Streusel Apple Pie Recipe  - Food.com,Unfold,PERSON,768,774,6
+Walnut Streusel Apple Pie Recipe  - Food.com,Bake,PERSON,1101,1105,4
+Apple Crumb Pie (Zwt Midwestern Region) Recipe  - Food.com,Bake,PERSON,531,535,4
+Apple Crumb Pie (Zwt Midwestern Region) Recipe  - Food.com,Bake,PERSON,859,863,4
+Scottish Apple Orange Marmalade Pie Recipe  - Food.com,Bake,PERSON,1233,1237,4
+Scottish Apple Orange Marmalade Pie Recipe  - Food.com,Serve,PERSON,1387,1392,5
+Perfect Apple Pie! Recipe  - Food.com,Granny Smith,PERSON,359,371,12
+Perfect Apple Pie! Recipe  - Food.com,Peel,PERSON,1196,1200,4
+Perfect Apple Pie! Recipe  - Food.com,nutmeg,PERSON,1404,1410,6
+Perfect Apple Pie! Recipe  - Food.com,Bake,PERSON,1952,1956,4
+Perfect Apple Pie! Recipe  - Food.com,Bake,PERSON,2706,2710,4
+Caramel Apple Pie Recipe  - Food.com,Flatten,PERSON,683,690,7
+Caramel Apple Pie Recipe  - Food.com,Brush,PERSON,1499,1504,5
+Caramel Apple Pie Recipe  - Food.com,Bake,PERSON,1626,1630,4
+Layered Apple Cranberry Pie Recipe  - Food.com,Cook,PERSON,569,573,4
+Layered Apple Cranberry Pie Recipe  - Food.com,golden brown,PERSON,1937,1949,12
+Apple Butterscotch Macadamia Pie Recipe  - Food.com,Serve,PERSON,673,678,5
+Butterscotch Apple Pie Recipe  - Food.com,Melt,PERSON,138,142,4
+Butterscotch Apple Pie Recipe  - Food.com,Cook,PERSON,183,187,4
+Butterscotch Apple Pie Recipe  - Food.com,Cook,PERSON,213,217,4
+Butterscotch Apple Pie Recipe  - Food.com,Bake,PERSON,301,305,4
+Easy Mini Apple Pies Recipe  - Food.com,Brush,PERSON,706,711,5
+Easy Mini Apple Pies Recipe  - Food.com,Bake,PERSON,757,761,4
+Maple Apple Pie Recipe  - Food.com,Chopped,PERSON,235,242,7
+Maple Apple Pie Recipe  - Food.com,Bake,PERSON,1760,1764,4
